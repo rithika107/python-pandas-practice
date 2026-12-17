@@ -1,0 +1,201 @@
+order_id,city,restaurant_type,distance_km,delivery_time_min,order_value,rating
+5001,Chennai,Cloud Kitchen,3.9,25.0,183.0,4.2
+5002,Bengaluru,Biryani House,4.4,31.0,668.0,4.1
+5003,Chennai,Biryani House,1.4,20.0,582.0,3.3
+5004,Kochi,Cafe,4.1,23.0,238.0,3.9
+5005,Bengaluru,Biryani House,1.8,18.0,382.0,4.4
+5006,Bengaluru,Fine Dining,4.4,-5.0,1761.0,4.1
+5007,Kochi,Cloud Kitchen,1.4,22.0,279.0,4.5
+5008,Kochi,Biryani House,4.6,35.0,491.0,3.9
+5009,Bengaluru,Cafe,5.9,41.0,392.0,3.6
+5010,Chennai,Fine Dining,6.4,36.0,1668.0,4.1
+5011,Bengaluru,Cloud Kitchen,2.5,17.0,283.0,3.9
+5012,Bengaluru,Biryani House,4.8,36.0,679.0,4.2
+5013,Bengaluru,Biryani House,2.0,22.0,581.0,4.3
+5014,Bengaluru,Cloud Kitchen,5.1,28.0,493.0,4.9
+5015,Kochi,Cafe,5.6,37.0,482.0,3.5
+5016,Chennai,Cloud Kitchen,8.3,43.0,353.0,3.9
+5017,Kochi,Biryani House,4.0,30.0,361.0,4.3
+5018,Bengaluru,Cloud Kitchen,3.2,13.0,282.0,4.2
+5019,Kochi,Fine Dining,7.8,41.0,2125.0,4.4
+5020,Chennai,Cafe,3.8,23.0,231.0,
+5021,Bengaluru,Biryani House,18.5,88.0,505.0,4.2
+5022,Chennai,Cloud Kitchen,4.6,32.0,369.0,3.8
+5023,Bengaluru,Biryani House,4.6,28.0,532.0,3.4
+5024,Bengaluru,Biryani House,6.5,34.0,668.0,4.0
+5025,Kochi,Cafe,3.4,25.0,362.0,4.2
+5026,Kochi,Cafe,4.1,28.0,312.0,4.0
+5027,Chennai,Biryani House,3.2,23.0,686.0,3.8
+5028,Bengaluru,Biryani House,5.0,36.0,517.0,4.4
+5029,Bengaluru,Cloud Kitchen,1.6,13.0,266.0,3.8
+5030,Bengaluru,Fine Dining,3.5,28.0,2971.0,4.6
+5031,Kochi,Cloud Kitchen,4.3,30.0,460.0,4.7
+5032,Bengaluru,Cafe,6.6,33.0,408.0,3.8
+5033,Kochi,Cafe,5.0,25.0,319.0,4.2
+5034,Kochi,Cloud Kitchen,5.1,43.0,268.0,4.5
+5035,Kochi,Cloud Kitchen,2.4,20.0,343.0,4.3
+5036,Bengaluru,Fine Dining,2.9,23.0,2285.0,4.2
+5037,Bengaluru,Cafe,5.9,32.0,336.0,2.9
+5038,Chennai,Biryani House,8.1,44.0,522.0,4.3
+5039,Chennai,Fine Dining,4.5,34.0,2148.0,3.8
+5040,Kochi,Cafe,3.7,28.0,393.0,4.9
+5041,Kochi,Biryani House,4.4,30.0,493.0,4.3
+5042,Kochi,Biryani House,8.7,50.0,6400.0,4.6
+5043,Bengaluru,Cloud Kitchen,4.1,35.0,449.0,4.5
+5044,Bengaluru,Cloud Kitchen,3.4,27.0,231.0,3.1
+5045,Kochi,Biryani House,1.8,23.0,433.0,2.8
+5046,Bengaluru,Cloud Kitchen,8.6,45.0,409.0,4.5
+5047,Kochi,Biryani House,6.5,38.0,317.0,4.1
+5048,Chennai,Cloud Kitchen,9.5,51.0,434.0,4.0
+5049,Kochi,Cafe,4.7,27.0,331.0,4.3
+5050,Kochi,Biryani House,5.6,27.0,627.0,3.0
+5051,Chennai,Fine Dining,3.7,29.0,1415.0,4.1
+5052,Bengaluru,Cafe,4.0,25.0,342.0,3.9
+5053,Bengaluru,Cafe,3.2,18.0,349.0,4.0
+5054,Bengaluru,Cloud Kitchen,3.7,31.0,370.0,3.5
+5055,Chennai,Fine Dining,3.8,32.0,1723.0,4.1
+5056,Bengaluru,Cafe,4.9,25.0,372.0,4.4
+5057,Bengaluru,Cloud Kitchen,5.6,32.0,166.0,4.8
+5058,Chennai,Fine Dining,8.3,46.0,1727.0,4.2
+5059,Kochi,Cloud Kitchen,5.1,33.0,310.0,3.7
+5060,Kochi,Biryani House,4.6,34.0,360.0,4.1
+5061,Bengaluru,Cloud Kitchen,2.3,0.0,144.0,4.0
+5062,Bengaluru,Biryani House,4.6,28.0,636.0,4.4
+5063,Kochi,Cafe,8.2,43.0,184.0,
+5064,Kochi,Cloud Kitchen,3.7,31.0,373.0,4.5
+5065,Chennai,Biryani House,5.0,30.0,552.0,3.8
+5066,Chennai,Biryani House,2.7,22.0,651.0,3.0
+5067,Bengaluru,Biryani House,7.7,51.0,679.0,4.6
+5068,Chennai,Cloud Kitchen,3.1,24.0,323.0,3.3
+5069,Kochi,Biryani House,1.9,19.0,527.0,4.0
+5070,Kochi,Biryani House,4.1,29.0,497.0,4.4
+5071,Kochi,Biryani House,4.9,34.0,699.0,3.7
+5072,Bengaluru,Cafe,4.4,26.0,333.0,4.0
+5073,Bengaluru,Biryani House,3.0,24.0,675.0,4.4
+5074,Kochi,Fine Dining,5.7,35.0,728.0,2.9
+5075,Bengaluru,Cloud Kitchen,3.9,32.0,247.0,4.4
+5076,Kochi,Cafe,5.7,34.0,313.0,4.0
+5077,Kochi,Fine Dining,1.8,20.0,1989.0,4.0
+5078,Kochi,Cloud Kitchen,21.0,97.0,332.0,4.6
+5079,Chennai,Biryani House,6.7,42.0,473.0,4.0
+5080,Kochi,Cloud Kitchen,5.6,29.0,451.0,3.5
+5081,Chennai,Cloud Kitchen,2.9,23.0,374.0,4.2
+5082,Kochi,Cafe,3.8,32.0,158.0,4.6
+5083,Bengaluru,Cloud Kitchen,7.7,40.0,445.0,3.9
+5084,Kochi,Cafe,5.7,34.0,319.0,4.3
+5085,Bengaluru,Cafe,4.7,39.0,320.0,4.2
+5086,Bengaluru,Cafe,4.2,25.0,345.0,3.3
+5087,Kochi,Biryani House,8.5,51.0,465.0,4.2
+5088,Bengaluru,Biryani House,3.7,25.0,667.0,4.1
+5089,Chennai,Cafe,5.5,40.0,3.0,4.3
+5090,Bengaluru,Cloud Kitchen,5.0,37.0,250.0,4.2
+5091,Bengaluru,Fine Dining,2.1,23.0,1707.0,3.9
+5092,Kochi,Cafe,5.9,35.0,426.0,3.5
+5093,Chennai,Cloud Kitchen,6.4,37.0,381.0,4.5
+5094,Kochi,Fine Dining,3.1,33.0,1658.0,4.5
+5095,Chennai,Cloud Kitchen,3.7,27.0,411.0,4.0
+5096,Kochi,Cloud Kitchen,4.0,27.0,469.0,4.9
+5097,Kochi,Cloud Kitchen,3.6,31.0,342.0,4.4
+5098,Bengaluru,Biryani House,3.5,21.0,615.0,3.6
+5099,Bengaluru,Cafe,4.7,32.0,274.0,3.2
+5100,Kochi,Fine Dining,0.0,28.0,2180.0,3.8
+5101,Bengaluru,Cafe,3.7,33.0,311.0,4.3
+5102,Kochi,Biryani House,4.6,19.0,667.0,4.1
+5103,Kochi,Biryani House,6.9,43.0,458.0,4.4
+5104,Kochi,Cafe,5.0,34.0,258.0,3.8
+5105,Bengaluru,Cloud Kitchen,6.1,47.0,261.0,3.7
+5106,Bengaluru,Cloud Kitchen,1.8,19.0,161.0,4.1
+5107,Chennai,Cafe,4.0,27.0,276.0,3.6
+5108,Bengaluru,Cafe,1.5,14.0,254.0,5.0
+5109,Chennai,Cloud Kitchen,5.5,33.0,333.0,3.5
+5110,Kochi,Cloud Kitchen,8.7,48.0,283.0,4.5
+5111,Bengaluru,Cloud Kitchen,2.0,27.0,412.0,3.9
+5112,Chennai,Cloud Kitchen,8.0,45.0,368.0,4.5
+5113,Kochi,Fine Dining,4.5,31.0,1499.0,4.6
+5114,Chennai,Cafe,5.1,30.0,205.0,4.1
+5115,Kochi,Cafe,4.5,18.0,267.0,4.2
+5116,Bengaluru,Biryani House,3.9,27.0,715.0,4.5
+5117,Kochi,Biryani House,1.9,22.0,299.0,
+5118,Kochi,Cafe,4.4,26.0,398.0,3.9
+5119,Chennai,Biryani House,7.7,46.0,476.0,3.7
+5120,Kochi,Fine Dining,4.8,27.0,1879.0,4.2
+5121,Kochi,Cloud Kitchen,3.7,23.0,7200.0,4.5
+5122,Chennai,Cloud Kitchen,4.9,34.0,363.0,3.3
+5123,Bengaluru,Cafe,6.1,44.0,388.0,3.7
+5124,Bengaluru,Fine Dining,4.3,23.0,1823.0,3.5
+5125,Chennai,Fine Dining,4.5,35.0,1602.0,4.8
+5126,Bengaluru,Cafe,4.8,28.0,339.0,4.5
+5127,Chennai,Cloud Kitchen,2.4,20.0,341.0,3.8
+5128,Kochi,Cafe,3.0,24.0,341.0,3.7
+5129,Kochi,Fine Dining,3.9,27.0,2235.0,4.1
+5130,Bengaluru,Cloud Kitchen,4.1,30.0,378.0,4.1
+5131,Kochi,Cafe,4.0,27.0,334.0,3.6
+5132,Kochi,Cafe,4.6,30.0,329.0,3.4
+5133,Chennai,Cafe,8.6,44.0,210.0,3.0
+5134,Kochi,Cafe,3.2,999.0,278.0,3.2
+5135,Chennai,Biryani House,3.4,22.0,611.0,5.0
+5136,Kochi,Cloud Kitchen,2.4,19.0,438.0,4.2
+5137,Bengaluru,Cafe,7.0,39.0,289.0,4.3
+5138,Bengaluru,Cafe,2.9,22.0,317.0,4.3
+5139,Bengaluru,Cloud Kitchen,2.2,24.0,251.0,
+5140,Bengaluru,Biryani House,2.4,30.0,753.0,3.5
+5141,Bengaluru,Cloud Kitchen,1.4,16.0,225.0,3.7
+5142,Bengaluru,Fine Dining,3.8,21.0,1717.0,4.5
+5143,Kochi,Cloud Kitchen,5.9,40.0,396.0,4.7
+5144,Kochi,Cafe,6.4,39.0,291.0,3.3
+5145,Kochi,Cafe,3.1,23.0,484.0,4.2
+5146,Kochi,Biryani House,4.6,31.0,598.0,3.6
+5147,Bengaluru,Cloud Kitchen,3.7,21.0,315.0,4.2
+5148,Kochi,Cafe,4.9,33.0,293.0,4.5
+5149,Kochi,Biryani House,3.5,28.0,604.0,4.6
+5150,Kochi,Fine Dining,2.6,30.0,2282.0,3.5
+5151,Chennai,Cloud Kitchen,19.2,92.0,361.0,4.4
+5152,Bengaluru,Cafe,4.7,35.0,234.0,3.8
+5153,Bengaluru,Biryani House,2.5,28.0,538.0,4.3
+5154,Kochi,Biryani House,3.8,33.0,530.0,4.2
+5155,Kochi,Cloud Kitchen,2.9,23.0,486.0,4.2
+5156,Chennai,Biryani House,2.1,15.0,343.0,4.0
+5157,Bengaluru,Fine Dining,5.4,32.0,1544.0,4.0
+5158,Bengaluru,Fine Dining,1.3,22.0,1867.0,4.4
+5159,Kochi,Cloud Kitchen,2.8,22.0,398.0,3.9
+5160,Kochi,Cloud Kitchen,3.2,22.0,208.0,4.3
+5161,Kochi,Cloud Kitchen,4.3,37.0,451.0,4.2
+5162,Kochi,Cloud Kitchen,3.2,30.0,411.0,3.7
+5163,Chennai,Cafe,4.2,35.0,356.0,3.0
+5164,Kochi,Cafe,2.9,21.0,284.0,5.0
+5165,Bengaluru,Fine Dining,2.5,24.0,1967.0,3.4
+5166,Chennai,Biryani House,7.9,40.0,426.0,4.3
+5167,Kochi,Cafe,2.1,18.0,325.0,4.0
+5168,Bengaluru,Cafe,4.1,25.0,305.0,4.3
+5169,Kochi,Cloud Kitchen,9.5,52.0,329.0,4.1
+5170,Chennai,Biryani House,4.8,35.0,355.0,4.2
+5171,Chennai,Fine Dining,2.8,25.0,0.0,4.6
+5172,Chennai,Cloud Kitchen,3.7,31.0,422.0,3.7
+5173,Chennai,Biryani House,4.8,29.0,682.0,3.6
+5174,Kochi,Cafe,1.9,23.0,272.0,4.3
+5175,Kochi,Biryani House,9.5,52.0,630.0,
+5176,Chennai,Cafe,7.0,41.0,338.0,5.0
+5177,Bengaluru,Biryani House,4.1,29.0,595.0,3.0
+5178,Bengaluru,Cloud Kitchen,6.9,35.0,255.0,3.6
+5179,Bengaluru,Biryani House,2.0,14.0,591.0,3.7
+5180,Bengaluru,Cloud Kitchen,4.3,28.0,353.0,3.9
+5181,Kochi,Fine Dining,2.2,23.0,1818.0,4.2
+5182,Kochi,Biryani House,4.3,24.0,377.0,3.7
+5183,Bengaluru,Cloud Kitchen,4.5,26.0,366.0,3.7
+5184,Chennai,Cloud Kitchen,4.0,28.0,80.0,4.3
+5185,Bengaluru,Cafe,4.6,30.0,252.0,3.3
+5186,Chennai,Biryani House,6.0,39.0,391.0,
+5187,Chennai,Cafe,7.1,45.0,276.0,
+5188,Kochi,Cafe,4.2,24.0,286.0,4.6
+5189,Kochi,Biryani House,4.7,23.0,576.0,3.9
+5190,Chennai,Cafe,2.0,12.0,239.0,4.1
+5191,Bengaluru,Cafe,4.8,18.0,393.0,4.2
+5192,Bengaluru,Cafe,5.5,34.0,277.0,3.9
+5193,Kochi,Cafe,4.0,31.0,307.0,3.4
+5194,Kochi,Cloud Kitchen,3.6,27.0,441.0,4.9
+5195,Kochi,Fine Dining,4.7,27.0,2167.0,3.4
+5196,Bengaluru,Fine Dining,5.4,38.0,1418.0,3.3
+5197,Bengaluru,Cloud Kitchen,6.9,44.0,261.0,4.2
+5198,Bengaluru,Fine Dining,3.0,28.0,1668.0,4.2
+5199,Kochi,Cafe,4.2,30.0,287.0,
+5200,Chennai,Cafe,5.0,27.0,350.0,4.2
